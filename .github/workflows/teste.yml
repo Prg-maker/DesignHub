@@ -1,0 +1,17 @@
+
+name: Teste
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Run Testes
+        run: npm run test
+
+      - name : Run Lint
+        run: npm run lint

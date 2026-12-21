@@ -1,0 +1,13 @@
+on:
+    schedule:
+        - cron: '*/2 * * * ' # Runs every day at midnight
+
+jobs: 
+    build:
+        runs-on: ubuntu-latest
+    
+        steps:
+        - uses: actions/checkout@v3
+        
+        - name: run echo current time
+          run: ech o "Current time is $(date)"
