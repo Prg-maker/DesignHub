@@ -1,4 +1,4 @@
-name: schedule
+name: schedulea
 
 on:
     schedule:
